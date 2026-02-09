@@ -1,5 +1,8 @@
 # Welcome to the Dinodex wiki!
 
+Welcome to the dinodex wiki! 
+
+## Command overview
 [Collect a dino](collect)
 
 [View your dinos](mydinos)
