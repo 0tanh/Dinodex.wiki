@@ -1,6 +1,7 @@
 Usage
 
 Input
+
 ```dinodex collect```
 
 Output
