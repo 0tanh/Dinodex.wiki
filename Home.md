@@ -5,12 +5,12 @@ Welcome to the dinodex wiki!
 ## Command overview
 [Collect a dino](collect)
 
-[View your dinos](mydinos)
+### [View your dinos](mydinos)
 
-[View a gallery of your dinos](gallery)
+### [View a gallery of your dinos](gallery)
 
-[Configure your dex](config)
+### [Configure your dex](config)
 
-[Export a dex of dinos](export)
+### [Export a dex of dinos](export)
 
-[Import a dex of dinos](import)
+### [Import a dex of dinos](import)
