@@ -1,11 +1,13 @@
 # Welcome to the Dinodex wiki!
 
-[Collect a dino]()
+[Collect a dino](collect)
 
-[View your dinos]()
+[View your dinos](mydinos)
 
-[View a gallery of your dinos]()
+[View a gallery of your dinos](gallery)
 
-[Export a dex of dinos]()
+[Configure your dex](config)
 
-[Import a dex of dinos]()
+[Export a dex of dinos](export)
+
+[Import a dex of dinos](import)
