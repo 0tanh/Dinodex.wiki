@@ -1,4 +1,8 @@
-Usage
+## Summary
+Look for a new dino to add to your collection! You will get a description of your new friend, along a bit about their species and an ascii picture of them
+
+
+## Usage
 
 Input
 
