@@ -2,8 +2,8 @@
 
 Welcome to the dinodex wiki! 
 
-## Command overview
-[Collect a dino](collect)
+# Command overview
+### [Collect a dino](collect)
 
 ### [View your dinos](mydinos)
 
